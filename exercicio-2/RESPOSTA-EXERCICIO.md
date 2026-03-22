@@ -21,13 +21,6 @@
    - Se a rota for protegida por middleware/guard em produção, mas os testes chamarem o controller direto sem `req.user`, o teste passa e o bug fica escondido.
    - Testes de integração que não sobem o guard ou não injetam o `user` no `req` podem estar validando o fluxo errado.
 
-5. **Falta de testes de segurança**
-   - Testes não cobrem cenários como:
-     - Chamada sem token
-     - Token inválido/expirado
-     - Confirmação de que usuário A não vê dados de usuário B
-   - Sem isso, vazamentos de dados entre usuários passam despercebidos.
-
 ---
 
 ## 4. Follow-up: 500 requisições simultâneas — estratégias de performance e estabilidade
