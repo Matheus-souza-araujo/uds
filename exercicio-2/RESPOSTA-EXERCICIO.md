@@ -56,6 +56,7 @@ async listarPorUsuario(userId: string): Promise<Fatura[]> {
 - Usar `@nestjs/throttler` para limitar requisições por IP ou por `userId`.
 - Evita sobrecarga de um único cliente.
 - Ex.: 100 req/min por IP na rota de listagem.
+- Já utilizei essa estrategia em um serviço com uma rota aberta que tinhamos e funcionou perfeitamente
 
 ### Abordagem 3: Paginação
 
